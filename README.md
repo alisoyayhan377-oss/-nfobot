@@ -1,0 +1,2 @@
+# -nfobot
+İdea 
